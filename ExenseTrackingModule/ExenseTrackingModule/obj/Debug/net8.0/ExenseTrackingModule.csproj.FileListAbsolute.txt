@@ -1,0 +1,14 @@
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.AssemblyInfoInputs.cache
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.AssemblyInfo.cs
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.csproj.CoreCompileInputs.cache
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\bin\Debug\net8.0\ExenseTrackingModule.exe
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\bin\Debug\net8.0\ExenseTrackingModule.deps.json
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\bin\Debug\net8.0\ExenseTrackingModule.runtimeconfig.json
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\bin\Debug\net8.0\ExenseTrackingModule.dll
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\bin\Debug\net8.0\ExenseTrackingModule.pdb
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.dll
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\refint\ExenseTrackingModule.dll
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.pdb
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ExenseTrackingModule.genruntimeconfig.cache
+C:\Users\ASUS\Desktop\5EC3\.net\PRACTICALS\ExenseTrackingModule\ExenseTrackingModule\obj\Debug\net8.0\ref\ExenseTrackingModule.dll
